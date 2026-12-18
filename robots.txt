@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://biasedagostino.github.io/sitemap.xml
